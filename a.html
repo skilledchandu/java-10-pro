@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Error Handling Example</title>
+</head>
+<body>
+
+<h2>JS Error Handling Demo</h2>
+
+<p id="output"></p>
+
+<script>
+  function runErrorExample() {
+    try {
+      throw new Error("Something went wrong in the code!");
+    } catch (err) {
+      document.getElementById("output").innerText = "Error: " + err.message;
+    }
+  }
+
+  runErrorExample();
+</script>
+
+</body>
+</html>
